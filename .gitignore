@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Output files
+received_file
+received_file.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
